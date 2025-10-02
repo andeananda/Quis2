@@ -1,0 +1,36 @@
+
+body {
+    text-align: center;  
+    padding: 24px;
+}
+
+.foto {
+    width: 100px;
+    border-radius: 40%;
+}
+
+.icon {
+    width: 30px;
+    padding-left: 20px;
+}
+.data{
+    margin-top: 20px;
+    margin-bottom: 20px;
+padding: 16px;
+background: #fff;
+border-radius: 14px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.sosialmedia{
+    display: flex;
+    justify-content: center;
+}
+.kotk{
+    text-align: center;
+    justify-content: center;
+margin-bottom: 24px;
+padding: 20px;
+background: #ffb6d9; 
+border-radius: 16px;
+box-shadow: 0 6px 20px rgba(255, 182, 217, 0.4);
+}
